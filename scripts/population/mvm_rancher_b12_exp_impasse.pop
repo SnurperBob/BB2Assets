@@ -880,6 +880,18 @@ WaveSchedule
                 targetname      redteam
                 teamnum         2
             }
+	    OnSpawnOutput
+            {
+                target powerup_kill
+                Action Enable
+                Delay 0.5
+            }
+            logic_timer
+            {
+                "targetname" "powerup_kill"
+                "RefireTime" "0.1"
+                "OnTimer" "item_powerup_rune,kill,,0,-1"
+            }
         }
 
         // mechanics///////////////////////////////////////////////////////////////////////
