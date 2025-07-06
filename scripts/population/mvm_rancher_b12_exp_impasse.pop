@@ -5498,7 +5498,7 @@ WaveSchedule
             {
                 Health                      28000
                 ClassIcon                   tank_combine_harvester
-                Speed                       95
+                Speed                       90
                 Name                        tankboss_harvester
                 Skin                        2
                 StartingPathTrackNode       tank_start_harvester
@@ -5519,11 +5519,11 @@ WaveSchedule
         {
             Name                    NonFollowers
             WaitForAllDead          2a
-            TotalCount              6
-            MaxActive               6
+            TotalCount              4
+            MaxActive               4
             SpawnCount              2
             WaitBetweenSpawns       18
-            WaitBeforeStarting      15
+            WaitBeforeStarting      20
             TotalCurrency           50
             Where                   spawnbot_left
 
