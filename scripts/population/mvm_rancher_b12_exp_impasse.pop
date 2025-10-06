@@ -9,7 +9,6 @@ WaveSchedule
     CanBotsAttackWhileInSpawnRoom                   No
     RespawnWaveTime                                 2
     Advanced                                        1
-    NoRomevisionCosmetics                           1
     FlagEscortCountOffset                           -2
     WaveStartCountdown                              5
     SentryBusterFriendlyFire                        1
@@ -6784,16 +6783,6 @@ WaveSchedule
             Target      bignet
             Action      RunScriptCode
             Param "
-            IncludeScript(`tankextensions_main`, getroottable())
-            TankExt.SetValueOverrides({
-                    COMBATTANK_ROTATE_SPEED_DEFAULT = 0.85   // default: 0.8
-                    COMBATTANK_MAX_RANGE = 2000            // default: 1400
-
-                    COMBATTANK_MINIGUN_SPREAD_MULTIPLIER = 1.25
-                })
-                IncludeScript(`tankextensions/combattank`, getroottable())
-                IncludeScript(`tankextensions/combattank_weapons/minigun`, getroottable())
-                IncludeScript(`tankextensions/combattank_weapons/fireball`, getroottable())
 
             EntFire(`wavebarCycler`, `trigger`, `0`, -1)
             "
@@ -8730,13 +8719,12 @@ WaveSchedule
 
             Tank
             {
-                Health                      30000
-                ClassIcon                   tank_combat_minigun
+                Health                      47500
+                ClassIcon                   tank
                 Speed                       80
-                Name                        "combattank|minigun|fireball"
+                Name                        "damn"
                 Skin                        2
                 StartingPathTrackNode       path_tank_left
-                SpawnTemplate combattank_bomb
 
                 OnKilledOutput
                 {
