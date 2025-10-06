@@ -95,7 +95,7 @@ switch (wave_num)
                 ["blueside_indicator", 1, MVM_CLASS_FLAG_NORMAL | MVM_CLASS_FLAG_SUPPORT],
 
                 ["tank_combine_harvester", 2, MVM_CLASS_FLAG_MINIBOSS],
-                ["tank_combat_minigun", 1, MVM_CLASS_FLAG_MINIBOSS],
+                ["tank", 1, MVM_CLASS_FLAG_MINIBOSS],
                 ["heavy_shotgun", 6, MVM_CLASS_FLAG_MINIBOSS],
                 ["scout_stun_giant_armored", 6, MVM_CLASS_FLAG_MINIBOSS],
                 ["soldier_spammer", 8,  MVM_CLASS_FLAG_MINIBOSS],
@@ -216,4 +216,5 @@ EntFire("tf_objective_resource", "$SetClientProp$m_nMannVsMachineMaxWaveCount", 
 AlternateWaves.ClearWaveIcons()
 
 EntFire("bomb_endurance", "RunScriptFile", "snurper_bombhop.nut", 0.22)
+
 EntFire("wave_init_relay_route_r", "Trigger", null, 0.24)
